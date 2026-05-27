@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6398006f-19ca-43b8-9ce9-c048ba1dd063" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject4.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/operations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/api/v1/wallets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repository/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repository/wallets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/service/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/service/operations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/service/wallets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="6" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000034693739665" />
+      <entry key="S5" value="1.0169066085732905" />
+      <entry key="S10" value="1.1678492169593644" />
+      <entry key="S30" value="2.3407074994795094" />
+      <entry key="S60" value="3.6687492757985263" />
+      <entry key="M2" value="6.11256354922451" />
+      <entry key="M5" value="16.129588868288202" />
+      <entry key="M10" value="34.05651690269417" />
+      <entry key="M15" value="50.413787378758954" />
+      <entry key="M30" value="96.25479111266044" />
+      <entry key="H1" value="178.25902321351654" />
+      <entry key="H2" value="278.9259118835251" />
+      <entry key="H4" value="363.3092757936386" />
+      <entry key="D1" value="462.16306343877505" />
+      <entry key="W1" value="482.5000847640669" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.895043797355504E-146" />
+      <entry key="S2" value="5.092979475471392E-37" />
+      <entry key="S5" value="4.120357804650415E-15" />
+      <entry key="S10" value="1.0188129318312237E-7" />
+      <entry key="S30" value="0.010492885426845986" />
+      <entry key="S60" value="0.23484574208449577" />
+      <entry key="M2" value="1.391901275798085" />
+      <entry key="M5" value="5.513384813336608" />
+      <entry key="M10" value="10.913300149032562" />
+      <entry key="M15" value="15.046602699397214" />
+      <entry key="M30" value="24.0561155296982" />
+      <entry key="H1" value="35.39364530619281" />
+      <entry key="H2" value="46.68141149801145" />
+      <entry key="H4" value="55.26294535529858" />
+      <entry key="D1" value="64.76995194184813" />
+      <entry key="W1" value="66.67384790171045" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7039953791546935E-15" />
+      <entry key="MS500" value="0.0011124837668184718" />
+      <entry key="S2" value="0.18265342895824788" />
+      <entry key="S5" value="0.5209299982052765" />
+      <entry key="S10" value="0.8685910467825747" />
+      <entry key="S30" value="2.221619191896597" />
+      <entry key="S60" value="3.820913887233436" />
+      <entry key="M2" value="7.43759058781156" />
+      <entry key="M5" value="21.580699000749938" />
+      <entry key="M10" value="44.91065793783657" />
+      <entry key="M15" value="65.40478645054966" />
+      <entry key="M30" value="120.26333892637932" />
+      <entry key="H1" value="213.61414419806295" />
+      <entry key="H2" value="325.5797992900153" />
+      <entry key="H4" value="418.5551236406225" />
+      <entry key="D1" value="526.9295274639376" />
+      <entry key="W1" value="549.1734158053797" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EGs25pxbAUV5G02UDdJZRzFZ3K" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6398006f-19ca-43b8-9ce9-c048ba1dd063" name="Changes" comment="" />
+      <created>1779816030876</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779816030876</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
