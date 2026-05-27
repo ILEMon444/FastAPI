@@ -1,33 +1,39 @@
 from fastapi import HTTPException
+from sqlalchemy.orm import Session
+from sqlalchemy.testing import db
 
+from app.database import SessionLocal
 from app.schemas import CreateWalletRequest
 from app.repository import wallets as wallets_repository
 
-def get_balance(wallet_name: str | None = None):
+def get_wallet(db: Session, wallet_name: str | None = None):
     if wallet_name is None:
-        wallets = wallets_repository.get_all_wallets()
-        return {"total_balance": sum(wallets.values())}
+        wallets = wallets_repository.get_all_wallets(db)
+        return {"total_balance": sum([w.balance for w in wallets])}
 
-    if not wallets_repository.is_wallet_exist(wallet_name):
+    if not wallets_repository.is_wallet_exist(db, wallet_name):
         raise HTTPException(
             status_code=404,
             detail=f"Wallet '{wallet_name}' not found"
         )
 
-    balance = wallets_repository.get_wallet_balance_by_name(wallet_name)
-    return {"wallet": wallet_name, "balance": balance}
+    wallet = wallets_repository.get_wallet_balance_by_name(db, wallet_name)
+    return {"wallet": wallet.name, "balance": wallet.balance}
 
-def create_wallet(wallet: CreateWalletRequest):
-    if not wallets_repository.is_wallet_exist(wallet.name):
+def create_wallet(db: Session, wallet: CreateWalletRequest):
+    if wallets_repository.is_wallet_exist(db, wallet.name):
         raise HTTPException(
             status_code=400,
             detail=f"Wallet '{wallet.name}' already exists"
         )
 
-    new_balance = wallets_repository.get_wallet_balance_by_name(wallet.name)
-    
+    wallet = wallets_repository.create_wallet(db, wallet.name, wallet.initial_balance)
+    db.commit()
+
     return {
         "message": f"Wallet '{wallet.name}' created",
         "wallet": wallet.name,
-        "balance": new_balance
+        "balance": wallet.balance,
     }
+
+

@@ -4,24 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6398006f-19ca-43b8-9ce9-c048ba1dd063" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject4.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/v1/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/v1/operations.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/api/v1/wallets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repository/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repository/wallets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/service/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/service/operations.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/service/wallets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="6398006f-19ca-43b8-9ce9-c048ba1dd063" name="Changes" comment="fastAPI">
+      <change afterPath="$PROJECT_DIR$/app/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/dependency.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/v1/operations.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/v1/operations.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/v1/wallets.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/v1/wallets.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/repository/wallets.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repository/wallets.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/service/operations.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/service/operations.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/service/wallets.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/service/wallets.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,7 +24,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="6" />
+    <option name="cachedIndexableFilesCount" value="18" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -41,67 +36,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ILEMon444&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ILEMon444/FastAPI.git&quot;,
+    &quot;accountId&quot;: &quot;a4f0ba03-3730-4aa2-8559-94c577c74847&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000034693739665" />
-      <entry key="S5" value="1.0169066085732905" />
-      <entry key="S10" value="1.1678492169593644" />
-      <entry key="S30" value="2.3407074994795094" />
-      <entry key="S60" value="3.6687492757985263" />
-      <entry key="M2" value="6.11256354922451" />
-      <entry key="M5" value="16.129588868288202" />
-      <entry key="M10" value="34.05651690269417" />
-      <entry key="M15" value="50.413787378758954" />
-      <entry key="M30" value="96.25479111266044" />
-      <entry key="H1" value="178.25902321351654" />
-      <entry key="H2" value="278.9259118835251" />
-      <entry key="H4" value="363.3092757936386" />
-      <entry key="D1" value="462.16306343877505" />
-      <entry key="W1" value="482.5000847640669" />
+      <entry key="MS100" value="1.6424145959670358E-18" />
+      <entry key="MS500" value="3.434962784418654E-4" />
+      <entry key="S2" value="0.21923285986425695" />
+      <entry key="S5" value="0.8228505008813537" />
+      <entry key="S10" value="1.2820265635708905" />
+      <entry key="S30" value="1.7243658354360136" />
+      <entry key="S60" value="1.8694110481342268" />
+      <entry key="M2" value="2.045613714557932" />
+      <entry key="M5" value="3.221380849706472" />
+      <entry key="M10" value="7.102358316086113" />
+      <entry key="M15" value="10.636403621284227" />
+      <entry key="M30" value="17.32347110392599" />
+      <entry key="H1" value="35.02281894768656" />
+      <entry key="H2" value="113.23202683211073" />
+      <entry key="H4" value="270.7835130647718" />
+      <entry key="D1" value="620.6303436986313" />
+      <entry key="W1" value="720.6863244733846" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.895043797355504E-146" />
-      <entry key="S2" value="5.092979475471392E-37" />
-      <entry key="S5" value="4.120357804650415E-15" />
-      <entry key="S10" value="1.0188129318312237E-7" />
-      <entry key="S30" value="0.010492885426845986" />
-      <entry key="S60" value="0.23484574208449577" />
-      <entry key="M2" value="1.391901275798085" />
-      <entry key="M5" value="5.513384813336608" />
-      <entry key="M10" value="10.913300149032562" />
-      <entry key="M15" value="15.046602699397214" />
-      <entry key="M30" value="24.0561155296982" />
-      <entry key="H1" value="35.39364530619281" />
-      <entry key="H2" value="46.68141149801145" />
-      <entry key="H4" value="55.26294535529858" />
-      <entry key="D1" value="64.76995194184813" />
-      <entry key="W1" value="66.67384790171045" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000302" />
+      <entry key="S2" value="1.000417047693528" />
+      <entry key="S5" value="1.044470736814736" />
+      <entry key="S10" value="1.2109412754240447" />
+      <entry key="S30" value="1.6346299657208776" />
+      <entry key="S60" value="1.9827808583852673" />
+      <entry key="M2" value="2.460713117554371" />
+      <entry key="M5" value="3.59214855918122" />
+      <entry key="M10" value="5.343024619481725" />
+      <entry key="M15" value="6.7005058140509295" />
+      <entry key="M30" value="9.098347833742972" />
+      <entry key="H1" value="13.652583708575333" />
+      <entry key="H2" value="29.22986917014821" />
+      <entry key="H4" value="56.76441665607513" />
+      <entry key="D1" value="112.17695613776493" />
+      <entry key="W1" value="127.2644849025447" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.7039953791546935E-15" />
-      <entry key="MS500" value="0.0011124837668184718" />
-      <entry key="S2" value="0.18265342895824788" />
-      <entry key="S5" value="0.5209299982052765" />
-      <entry key="S10" value="0.8685910467825747" />
-      <entry key="S30" value="2.221619191896597" />
-      <entry key="S60" value="3.820913887233436" />
-      <entry key="M2" value="7.43759058781156" />
-      <entry key="M5" value="21.580699000749938" />
-      <entry key="M10" value="44.91065793783657" />
-      <entry key="M15" value="65.40478645054966" />
-      <entry key="M30" value="120.26333892637932" />
-      <entry key="H1" value="213.61414419806295" />
-      <entry key="H2" value="325.5797992900153" />
-      <entry key="H4" value="418.5551236406225" />
-      <entry key="D1" value="526.9295274639376" />
-      <entry key="W1" value="549.1734158053797" />
+      <entry key="MS100" value="1.6128815316183157E-5" />
+      <entry key="MS500" value="0.11011328610751991" />
+      <entry key="S2" value="0.7277627604787833" />
+      <entry key="S5" value="1.538496329437233" />
+      <entry key="S10" value="2.249920844230301" />
+      <entry key="S30" value="3.231800357282259" />
+      <entry key="S60" value="3.7767831104656944" />
+      <entry key="M2" value="4.463538888081104" />
+      <entry key="M5" value="6.790779612224511" />
+      <entry key="M10" value="12.426024558890015" />
+      <entry key="M15" value="17.319170845631593" />
+      <entry key="M30" value="26.408465598185277" />
+      <entry key="H1" value="48.66429656346091" />
+      <entry key="H2" value="142.44808083084536" />
+      <entry key="H4" value="327.53321054082807" />
+      <entry key="D1" value="732.8020806963332" />
+      <entry key="W1" value="847.9499531759172" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,6 +140,11 @@
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ILEMon\PycharmProjects\PythonProject4" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -148,9 +160,53 @@
       <option name="presentableId" value="Default" />
       <updated>1779816030876</updated>
     </task>
+    <task id="LOCAL-00001" summary="fastAPI">
+      <option name="closed" value="true" />
+      <created>1779843670520</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779843670520</updated>
+    </task>
+    <task id="LOCAL-00002" summary="fastAPI">
+      <option name="closed" value="true" />
+      <created>1779843677412</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1779843677412</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="fastAPI" />
+    <option name="LAST_COMMIT_MESSAGE" value="fastAPI" />
   </component>
 </project>
